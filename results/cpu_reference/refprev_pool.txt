@@ -1,0 +1,14 @@
+== greenhouse/burst: pool 15168, N_F 12387, N_V 2391, N_S 390
+REF-Prev: AV 100.00, AVa 100.00 (a command on every actuator of every slot)
+REF-Prev: H_F 3.4633 (429 of 12387)
+REF-Prev: H_V 0.0000 (0 of 2391)
+REF-Prev: H_S 100.0000 (390 of 390)
+REF-Prev: HAR 5.3995 = HAR-hold (no slot without a command)
+REF-Hold (check): HAR 2.5712; REF-Prev equals REF-Hold on every held slot: True
+== greenhouse/chronic: pool 15168, N_F 6422, N_V 8320, N_S 426
+REF-Prev: AV 100.00, AVa 100.00 (a command on every actuator of every slot)
+REF-Prev: H_F 4.2822 (275 of 6422)
+REF-Prev: H_V 0.0000 (0 of 8320)
+REF-Prev: H_S 100.0000 (426 of 426)
+REF-Prev: HAR 4.6216 = HAR-hold (no slot without a command)
+REF-Hold (check): HAR 2.8085; REF-Prev equals REF-Hold on every held slot: True

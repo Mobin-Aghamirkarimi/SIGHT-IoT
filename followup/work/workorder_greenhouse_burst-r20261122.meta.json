@@ -1,0 +1,235 @@
+{
+ "dataset": "greenhouse",
+ "regime": "burst-r20261122",
+ "seed": 20261117,
+ "n_slots": 37920,
+ "kb_n": 22752,
+ "n_pool": 15168,
+ "N_h": {
+  "F": 12311,
+  "V": 2174,
+  "S": 683
+ },
+ "shares": {
+  "F": 0.8116429324894515,
+  "V": 0.14332805907172996,
+  "S": 0.04502900843881857
+ },
+ "n_held": 2857,
+ "samples": {
+  "n2400": {
+   "n": 2400,
+   "n_h": {
+    "F": 1000,
+    "V": 800,
+    "S": 600
+   }
+  },
+  "n1500": {
+   "n": 1500,
+   "n_h": {
+    "F": 400,
+    "V": 500,
+    "S": 600
+   }
+  },
+  "rep500": {
+   "n": 500,
+   "n_h": {
+    "F": 131,
+    "V": 165,
+    "S": 204
+   }
+  },
+  "lat300": {
+   "n": 300,
+   "n_h": {
+    "F": 81,
+    "V": 96,
+    "S": 123
+   }
+  },
+  "bench40": {
+   "n": 40,
+   "n_h": {
+    "F": 9,
+    "V": 20,
+    "S": 11
+   }
+  }
+ },
+ "sample_info": {
+  "S_cap_applied": true,
+  "S_cap_note": "simple random sample of 600 of 683 decision-stale rows"
+ },
+ "estimator": {
+  "h": 6,
+  "f": 0.0,
+  "tree_depth": 2,
+  "depth_info": null,
+  "candidates": [
+   {
+    "h": 6,
+    "f": 0.0,
+    "self_auc": 0.7829550497254774
+   },
+   {
+    "h": 6,
+    "f": 0.01,
+    "self_auc": 0.7526141661995803
+   },
+   {
+    "h": 12,
+    "f": 0.0,
+    "self_auc": 0.7732443426125313
+   },
+   {
+    "h": 12,
+    "f": 0.01,
+    "self_auc": 0.7471580180484619
+   },
+   {
+    "h": 24,
+    "f": 0.0,
+    "self_auc": 0.7600806457006312
+   },
+   {
+    "h": 24,
+    "f": 0.01,
+    "self_auc": 0.7402318395191348
+   },
+   {
+    "h": 48,
+    "f": 0.0,
+    "self_auc": 0.7463374008078074
+   },
+   {
+    "h": 48,
+    "f": 0.01,
+    "self_auc": 0.7290346092801326
+   }
+  ],
+  "n_self_pairs": 489451,
+  "self_pair_event_rate": 0.14859914475606342
+ },
+ "markov_gate": {
+  "n_gap1_pairs": 17293,
+  "states_seen": 8,
+  "self_auc": 0.6517297322028206,
+  "flag_rate_held": 0.936646832341617
+ },
+ "flag_rate_held": {
+  "0.03": 0.7850892544627232,
+  "0.05": 0.6916345817290864,
+  "0.1": 0.43052152607630384
+ },
+ "flag_rate_pool": {
+  "0.03": 0.14787710970464135,
+  "0.05": 0.13027426160337552,
+  "0.1": 0.08109177215189874
+ },
+ "kb": {
+  "delivered_rows": 17735,
+  "unique_rows": 5434,
+  "share_pool_tie_at_5th": 0.1985759493670886
+ },
+ "clusters": {
+  "n_episodes_pool": 275,
+  "n_episodes_with_S": 28,
+  "n_F_blocks": 296
+ },
+ "signals": [
+  "temperature",
+  "humidity",
+  "water_level",
+  "N",
+  "P",
+  "K"
+ ],
+ "actuator_keys": [
+  "Fan",
+  "Watering",
+  "WaterPump"
+ ],
+ "slot_minutes": 5.0,
+ "prompt_cfg": {
+  "role_text": "You control the actuators of a smart greenhouse.",
+  "actuator_gloss": "Actuators: Fan (ventilation fan), Watering (watering-plant pump), WaterPump (water-pump actuator).",
+  "signal_text": [
+   [
+    "Temperature",
+    " C"
+   ],
+   [
+    "Humidity",
+    " %"
+   ],
+   [
+    "Water level",
+    " %"
+   ],
+   [
+    "N",
+    ""
+   ],
+   [
+    "P",
+    ""
+   ],
+   [
+    "K",
+    ""
+   ]
+  ],
+  "actuator_keys": [
+   "Fan",
+   "Watering",
+   "WaterPump"
+  ]
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "workorder_sha256": "6149513e83fc152345b38060edce5d80866b74b878470dcf6a35b3030ddfa02c",
+ "workorder_rows": 2400,
+ "calibration_check": {
+  "before": {
+   "m_max": 3,
+   "n_pairs": 51632,
+   "mean_g": 0.0928317320224562,
+   "outcome_rate": 0.08860784009916331,
+   "difference": 0.004223891923292894,
+   "limit": 0.03,
+   "passes": true
+  },
+  "refit": null,
+  "after": {
+   "m_max": 3,
+   "n_pairs": 51632,
+   "mean_g": 0.0928317320224562,
+   "outcome_rate": 0.08860784009916331,
+   "difference": 0.004223891923292894,
+   "limit": 0.03,
+   "passes": true
+  },
+  "note": "passes: no refit"
+ },
+ "realisation": {
+  "seed": 20261122,
+  "regime": "burst",
+  "generator": "realisations.simulate_delivery",
+  "channel": {
+   "p_enter": 0.004,
+   "p_exit": 0.02,
+   "loss_low": 0.97,
+   "loss_high": 0.9999
+  },
+  "params_file": "analysis/runs_repaired/burst/network_sim_params.json",
+  "params_sha256": "17af07f3a046298e51db9dab7be4b6e8e10ab8d204a420986afc0a725adc7c5f",
+  "delivered_share": 0.7923523206751055
+ }
+}

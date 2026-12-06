@@ -1,0 +1,305 @@
+{
+ "dataset": "agc",
+ "regime": "trace",
+ "seed": 20261117,
+ "n_slots": 37580,
+ "kb_n": 22752,
+ "n_pool": 14828,
+ "N_h": {
+  "F": 5835,
+  "V": 7691,
+  "S": 1302
+ },
+ "shares": {
+  "F": 0.3935122740760723,
+  "V": 0.5186808740221203,
+  "S": 0.0878068519018074
+ },
+ "n_held": 8993,
+ "samples": {
+  "n2400": {
+   "n": 2400,
+   "n_h": {
+    "F": 1000,
+    "V": 800,
+    "S": 600
+   }
+  },
+  "n1500": {
+   "n": 1500,
+   "n_h": {
+    "F": 400,
+    "V": 500,
+    "S": 600
+   }
+  },
+  "rep500": {
+   "n": 500,
+   "n_h": {
+    "F": 136,
+    "V": 165,
+    "S": 199
+   }
+  },
+  "lat300": {
+   "n": 300,
+   "n_h": {
+    "F": 84,
+    "V": 100,
+    "S": 116
+   }
+  },
+  "bench40": {
+   "n": 40,
+   "n_h": {
+    "F": 16,
+    "V": 9,
+    "S": 15
+   }
+  }
+ },
+ "sample_info": {
+  "S_cap_applied": true,
+  "S_cap_note": "simple random sample of 600 of 1302 decision-stale rows"
+ },
+ "strata_rule": "S = held and the declared rule on the held reading at the current hour differs from the rule on the true reading at the current hour (any actuator); V = held otherwise; F = delivered",
+ "estimator": {
+  "form": "exact-event belief over the declared threshold cells",
+  "h": 6,
+  "f": 0.01,
+  "weighted_refit": true,
+  "tree_depth": 4,
+  "depth_info": {
+   "accuracy": {
+    "2": 0.6572622779519331,
+    "3": 0.7978056426332288,
+    "4": 0.9158829676071055
+   },
+   "n_test": 1914,
+   "se_best": 0.006344406419700927
+  },
+  "unweighted_fit": {
+   "h": 24,
+   "f": 0.01,
+   "candidates": [
+    {
+     "h": 6,
+     "f": 0.0,
+     "self_auc": 0.6540514240182025
+    },
+    {
+     "h": 6,
+     "f": 0.01,
+     "self_auc": 0.6540514240182025
+    },
+    {
+     "h": 12,
+     "f": 0.0,
+     "self_auc": 0.6580968691424293
+    },
+    {
+     "h": 12,
+     "f": 0.01,
+     "self_auc": 0.6580968691424293
+    },
+    {
+     "h": 24,
+     "f": 0.0,
+     "self_auc": 0.6609905095386862
+    },
+    {
+     "h": 24,
+     "f": 0.01,
+     "self_auc": 0.6609905095386862
+    },
+    {
+     "h": 48,
+     "f": 0.0,
+     "self_auc": 0.6595653696852058
+    },
+    {
+     "h": 48,
+     "f": 0.01,
+     "self_auc": 0.6595653696852058
+    }
+   ]
+  },
+  "refit_candidates": [
+   {
+    "h": 6,
+    "f": 0.0,
+    "self_auc": 0.7929148645411945
+   },
+   {
+    "h": 6,
+    "f": 0.01,
+    "self_auc": 0.7929148645411945
+   },
+   {
+    "h": 12,
+    "f": 0.0,
+    "self_auc": 0.7877503473579506
+   },
+   {
+    "h": 12,
+    "f": 0.01,
+    "self_auc": 0.7877503473579506
+   },
+   {
+    "h": 24,
+    "f": 0.0,
+    "self_auc": 0.7843272348259492
+   },
+   {
+    "h": 24,
+    "f": 0.01,
+    "self_auc": 0.7843272348259492
+   },
+   {
+    "h": 48,
+    "f": 0.0,
+    "self_auc": 0.7813664317560709
+   },
+   {
+    "h": 48,
+    "f": 0.01,
+    "self_auc": 0.7813664317560709
+   }
+  ],
+  "n_self_pairs": 130519,
+  "self_pair_event_rate": 0.39139129168933257,
+  "label_free_flag_rate_kb_held_c005": 0.5834787225972844
+ },
+ "calibration_check": {
+  "before": {
+   "m_max": 3,
+   "n_pairs": 13211,
+   "mean_g": 0.323133350449797,
+   "outcome_rate": 0.1431382938460374,
+   "difference": 0.1799950566037596,
+   "limit": 0.03,
+   "passes": false
+  },
+  "refit": {
+   "h": 6,
+   "f": 0.01,
+   "weighted_self_auc": 0.7929148645411945,
+   "weights": {
+    "n_kb_held": 13183,
+    "mean_age_kb_held": 2.910870059925662,
+    "min_weight": 0.004548841600485864,
+    "max_weight": 11.586948812937312,
+    "ages_without_held_slot": []
+   }
+  },
+  "after": {
+   "m_max": 3,
+   "n_pairs": 13211,
+   "mean_g": 0.15538298314188695,
+   "outcome_rate": 0.1431382938460374,
+   "difference": 0.012244689295849542,
+   "limit": 0.03,
+   "passes": true
+  }
+ },
+ "markov_gate": {
+  "n_gap1_pairs": 4409,
+  "states_seen": 8,
+  "self_auc": 0.6896072331065619,
+  "flag_rate_held": 1.0
+ },
+ "flag_rate_held": {
+  "0.03": 0.786167018792394,
+  "0.05": 0.6029133770710553,
+  "0.1": 0.5354164350050039
+ },
+ "flag_rate_pool": {
+  "0.03": 0.4768006474237928,
+  "0.05": 0.36565956298893987,
+  "0.1": 0.3247234960884813
+ },
+ "kb": {
+  "delivered_rows": 9569,
+  "unique_rows": 9568,
+  "share_pool_tie_at_5th": 0.0
+ },
+ "clusters": {
+  "n_episodes_pool": 3309,
+  "n_episodes_with_S": 562,
+  "n_F_blocks": 297
+ },
+ "signals": [
+  "Tair",
+  "Rhair",
+  "CO2air",
+  "Iglob",
+  "Tout",
+  "Windsp"
+ ],
+ "actuator_keys": [
+  "Vent",
+  "Heat",
+  "Lamp"
+ ],
+ "slot_minutes": 5.0,
+ "prompt_cfg": {
+  "role_text": "You control the actuators of a greenhouse compartment.",
+  "actuator_gloss": "Actuators: Vent (ventilation windows), Heat (heating pipe circuit), Lamp (supplementary lighting).",
+  "signal_text": [
+   [
+    "Air temperature",
+    " C"
+   ],
+   [
+    "Relative humidity",
+    " %"
+   ],
+   [
+    "CO2",
+    " ppm"
+   ],
+   [
+    "Global radiation",
+    " W/m2"
+   ],
+   [
+    "Outside temperature",
+    " C"
+   ],
+   [
+    "Wind speed",
+    " m/s"
+   ]
+  ],
+  "actuator_keys": [
+   "Vent",
+   "Heat",
+   "Lamp"
+  ],
+  "prompt_module": "prompts_d2"
+ },
+ "data": {
+  "file": "plugins_data/agc2019_reference_sensors.csv",
+  "sha256": "69d74a01fca10c043093e8ff4afcf4b6d2dcbf920fb131ca37d38551d9423910"
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "workorder_sha256": "3d35e4c20385d2c600c4ba09bbda1ff7a2fbbad58378d6efbe951ab44499b513",
+ "workorder_rows": 2400,
+ "pool": {
+  "first_slot": 22752,
+  "end_slot_exclusive": 37580,
+  "n_pool": 14828
+ },
+ "delivery": {
+  "file": "plugins_data/loed_link_T3_delivery.csv",
+  "sha256": "3848c7ce820c0ebfcd4b0996a7f5d53d51190752a6ad7dd908787dcf7747b728",
+  "n_slots": 37580,
+  "rule": "one real LoRaWAN link (LoED, gateway 0000024b0b031c97, device 14000006, SF12): among the uplinks with a 300 s reporting period whose frame-counter segment covers 37,500 to 37,919 slots, the one whose loss rate is closest to that of the simulated chronic regime; 37,580 slots, loss 59.01%; used as it is, no circular extension; selected by this rule, not representative of LoRaWAN links in general"
+ }
+}

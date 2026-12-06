@@ -1,0 +1,231 @@
+{
+ "dataset": "greenhouse",
+ "regime": "trace",
+ "seed": 20261117,
+ "n_slots": 37580,
+ "kb_n": 22752,
+ "n_pool": 14828,
+ "N_h": {
+  "F": 5835,
+  "V": 8609,
+  "S": 384
+ },
+ "shares": {
+  "F": 0.3935122740760723,
+  "V": 0.5805907742109523,
+  "S": 0.02589695171297545
+ },
+ "n_held": 8993,
+ "samples": {
+  "n2400": {
+   "n": 2400,
+   "n_h": {
+    "F": 1216,
+    "V": 800,
+    "S": 384
+   }
+  },
+  "n1500": {
+   "n": 1500,
+   "n_h": {
+    "F": 616,
+    "V": 500,
+    "S": 384
+   }
+  },
+  "rep500": {
+   "n": 500,
+   "n_h": {
+    "F": 194,
+    "V": 176,
+    "S": 130
+   }
+  },
+  "lat300": {
+   "n": 300,
+   "n_h": {
+    "F": 121,
+    "V": 101,
+    "S": 78
+   }
+  },
+  "bench40": {
+   "n": 40,
+   "n_h": {
+    "F": 16,
+    "V": 14,
+    "S": 10
+   }
+  }
+ },
+ "sample_info": {
+  "S_cap_applied": false
+ },
+ "estimator": {
+  "h": 6,
+  "f": 0.0,
+  "tree_depth": 2,
+  "depth_info": null,
+  "candidates": [
+   {
+    "h": 6,
+    "f": 0.0,
+    "self_auc": 0.7842418674116829
+   },
+   {
+    "h": 6,
+    "f": 0.01,
+    "self_auc": 0.76949737306628
+   },
+   {
+    "h": 12,
+    "f": 0.0,
+    "self_auc": 0.7681864206772024
+   },
+   {
+    "h": 12,
+    "f": 0.01,
+    "self_auc": 0.7590617152430875
+   },
+   {
+    "h": 24,
+    "f": 0.0,
+    "self_auc": 0.7496197318198062
+   },
+   {
+    "h": 24,
+    "f": 0.01,
+    "self_auc": 0.7452061861748192
+   },
+   {
+    "h": 48,
+    "f": 0.0,
+    "self_auc": 0.7295071006365165
+   },
+   {
+    "h": 48,
+    "f": 0.01,
+    "self_auc": 0.7286759005280161
+   }
+  ],
+  "n_self_pairs": 130519,
+  "self_pair_event_rate": 0.13785732345482268
+ },
+ "markov_gate": {
+  "n_gap1_pairs": 4409,
+  "states_seen": 8,
+  "self_auc": 0.6620883811051104,
+  "flag_rate_held": 0.7506949849883242
+ },
+ "flag_rate_held": {
+  "0.03": 0.31568998109640833,
+  "0.05": 0.27143333703991995,
+  "0.1": 0.16479484043144668
+ },
+ "flag_rate_pool": {
+  "0.03": 0.1914620987321284,
+  "0.05": 0.16462098732128405,
+  "0.1": 0.09994604801726463
+ },
+ "kb": {
+  "delivered_rows": 9569,
+  "unique_rows": 3897,
+  "share_pool_tie_at_5th": 0.17352306447261936
+ },
+ "clusters": {
+  "n_episodes_pool": 3309,
+  "n_episodes_with_S": 165,
+  "n_F_blocks": 297
+ },
+ "signals": [
+  "temperature",
+  "humidity",
+  "water_level",
+  "N",
+  "P",
+  "K"
+ ],
+ "actuator_keys": [
+  "Fan",
+  "Watering",
+  "WaterPump"
+ ],
+ "slot_minutes": 5.0,
+ "prompt_cfg": {
+  "role_text": "You control the actuators of a smart greenhouse.",
+  "actuator_gloss": "Actuators: Fan (ventilation fan), Watering (watering-plant pump), WaterPump (water-pump actuator).",
+  "signal_text": [
+   [
+    "Temperature",
+    " C"
+   ],
+   [
+    "Humidity",
+    " %"
+   ],
+   [
+    "Water level",
+    " %"
+   ],
+   [
+    "N",
+    ""
+   ],
+   [
+    "P",
+    ""
+   ],
+   [
+    "K",
+    ""
+   ]
+  ],
+  "actuator_keys": [
+   "Fan",
+   "Watering",
+   "WaterPump"
+  ]
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "workorder_sha256": "0b4cfcf2d76483c371f24de1a382f0c11ffaa096489cb9c5cf415d290cb41e43",
+ "workorder_rows": 2400,
+ "calibration_check": {
+  "before": {
+   "m_max": 3,
+   "n_pairs": 13211,
+   "mean_g": 0.08422567858196388,
+   "outcome_rate": 0.07009310423132238,
+   "difference": 0.014132574350641497,
+   "limit": 0.03,
+   "passes": true
+  },
+  "refit": null,
+  "after": {
+   "m_max": 3,
+   "n_pairs": 13211,
+   "mean_g": 0.08422567858196388,
+   "outcome_rate": 0.07009310423132238,
+   "difference": 0.014132574350641497,
+   "limit": 0.03,
+   "passes": true
+  },
+  "note": "passes: no refit; the unweighted fit of the frozen estimator stands"
+ },
+ "pool": {
+  "first_slot": 22752,
+  "end_slot_exclusive": 37580,
+  "n_pool": 14828
+ },
+ "delivery": {
+  "file": "plugins_data/loed_link_T3_delivery.csv",
+  "sha256": "3848c7ce820c0ebfcd4b0996a7f5d53d51190752a6ad7dd908787dcf7747b728",
+  "n_slots": 37580,
+  "rule": "one real LoRaWAN link (LoED, gateway 0000024b0b031c97, device 14000006, SF12): among the uplinks with a 300 s reporting period whose frame-counter segment covers 37,500 to 37,919 slots, the one whose loss rate is closest to that of the simulated chronic regime; 37,580 slots, loss 59.01%; used as it is, no circular extension; selected by this rule, not representative of LoRaWAN links in general"
+ }
+}

@@ -1,0 +1,2 @@
+# bench_latency.py uses only the Python 3.9+ standard library.
+# No third-party Python packages are required.

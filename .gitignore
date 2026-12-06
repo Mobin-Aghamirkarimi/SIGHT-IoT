@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/*.csv
+data/d1_series/*/IoT_Cleaned_ForLLM.csv
+results/cpu/
+channel_study/work/
+runner/work/workorder_greenhouse_*.csv
+runner/work/workorder_ext_greenhouse_*.csv
+runner/work/refprev_greenhouse_*.csv
+followup/work/workorder_greenhouse_*.csv
+followup/work/refprev_greenhouse_*.csv
+figures/*.png

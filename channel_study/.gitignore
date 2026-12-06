@@ -1,0 +1,6 @@
+# local caches and downloads (machine-specific; never part of the package)
+work/
+# written by the links-shift step
+out_links/
+__pycache__/
+*.pyc

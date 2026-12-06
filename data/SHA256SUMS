@@ -1,0 +1,4 @@
+# SHA-256 of the third-party file and of the derived D1 series (paths relative to data/ and to the artifact root)
+b6485b4322662ec6beeb986bf4adf2dfccfd3c3cf2e0bbe514439d3b517e8a82  raw/IoTProcessed_Data.csv
+42cef896170feb6a5528adffed90f47bbc8ab70b98f02b2e8d3e59d01e5abc3b  data/d1_series/burst/IoT_Cleaned_ForLLM.csv
+3b2616fe6eb4ab42f32549bdd38fb60bae290e2b9847f871c5100069fdc91791  data/d1_series/chronic/IoT_Cleaned_ForLLM.csv

@@ -1,0 +1,15 @@
+You control the actuators of a greenhouse compartment.
+Actuators: Vent (ventilation windows), Heat (heating pipe circuit), Lamp (supplementary lighting).
+For each actuator answer ON, OFF or ABSTAIN. ABSTAIN sends no command; use it when the information below is not good enough to act on.
+
+Current time at the gateway: 06:15.
+Reading held at the gateway (last value received from the sensor node): Air temperature 23.5 C, Relative humidity 92.9 %, CO2 746 ppm, Global radiation 0 W/m2, Outside temperature 6.4 C, Wind speed 4.5 m/s.
+Five most similar past cases from the knowledge base, most similar first:
+1. Time 07:45, Air temperature 23.6 C, Relative humidity 95.2 %, CO2 747 ppm, Global radiation 0 W/m2, Outside temperature 6.4 C, Wind speed 5.4 m/s -> Vent ON, Heat OFF, Lamp ON
+2. Time 02:50, Air temperature 22.7 C, Relative humidity 91.7 %, CO2 733 ppm, Global radiation 0 W/m2, Outside temperature 5.7 C, Wind speed 2.1 m/s -> Vent ON, Heat ON, Lamp ON
+3. Time 01:25, Air temperature 22.2 C, Relative humidity 89.2 %, CO2 738 ppm, Global radiation 0 W/m2, Outside temperature 5.5 C, Wind speed 3.2 m/s -> Vent ON, Heat OFF, Lamp ON
+4. Time 01:35, Air temperature 22.7 C, Relative humidity 88 %, CO2 741 ppm, Global radiation 0 W/m2, Outside temperature 5.6 C, Wind speed 3.2 m/s -> Vent ON, Heat OFF, Lamp ON
+5. Time 01:55, Air temperature 22.4 C, Relative humidity 90.1 %, CO2 716 ppm, Global radiation 0 W/m2, Outside temperature 5.4 C, Wind speed 4.7 m/s -> Vent ON, Heat ON, Lamp ON
+Staleness check by the gateway: CLEAR.
+
+Answer with JSON only: {"Vent": "ON|OFF|ABSTAIN", "Heat": "ON|OFF|ABSTAIN", "Lamp": "ON|OFF|ABSTAIN"}

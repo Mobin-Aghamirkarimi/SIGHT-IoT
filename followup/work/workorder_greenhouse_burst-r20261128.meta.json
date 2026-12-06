@@ -1,0 +1,234 @@
+{
+ "dataset": "greenhouse",
+ "regime": "burst-r20261128",
+ "seed": 20261117,
+ "n_slots": 37920,
+ "kb_n": 22752,
+ "n_pool": 15168,
+ "N_h": {
+  "F": 12697,
+  "V": 2217,
+  "S": 254
+ },
+ "shares": {
+  "F": 0.8370912447257384,
+  "V": 0.1461629746835443,
+  "S": 0.0167457805907173
+ },
+ "n_held": 2471,
+ "samples": {
+  "n2400": {
+   "n": 2400,
+   "n_h": {
+    "F": 1346,
+    "V": 800,
+    "S": 254
+   }
+  },
+  "n1500": {
+   "n": 1500,
+   "n_h": {
+    "F": 746,
+    "V": 500,
+    "S": 254
+   }
+  },
+  "rep500": {
+   "n": 500,
+   "n_h": {
+    "F": 226,
+    "V": 185,
+    "S": 89
+   }
+  },
+  "lat300": {
+   "n": 300,
+   "n_h": {
+    "F": 138,
+    "V": 104,
+    "S": 58
+   }
+  },
+  "bench40": {
+   "n": 40,
+   "n_h": {
+    "F": 21,
+    "V": 14,
+    "S": 5
+   }
+  }
+ },
+ "sample_info": {
+  "S_cap_applied": false
+ },
+ "estimator": {
+  "h": 6,
+  "f": 0.0,
+  "tree_depth": 2,
+  "depth_info": null,
+  "candidates": [
+   {
+    "h": 6,
+    "f": 0.0,
+    "self_auc": 0.7919101498698837
+   },
+   {
+    "h": 6,
+    "f": 0.01,
+    "self_auc": 0.7653175709786588
+   },
+   {
+    "h": 12,
+    "f": 0.0,
+    "self_auc": 0.7783847371506573
+   },
+   {
+    "h": 12,
+    "f": 0.01,
+    "self_auc": 0.7598148807169534
+   },
+   {
+    "h": 24,
+    "f": 0.0,
+    "self_auc": 0.7622860739469604
+   },
+   {
+    "h": 24,
+    "f": 0.01,
+    "self_auc": 0.747906058776093
+   },
+   {
+    "h": 48,
+    "f": 0.0,
+    "self_auc": 0.7449294470072408
+   },
+   {
+    "h": 48,
+    "f": 0.01,
+    "self_auc": 0.7361258698401935
+   }
+  ],
+  "n_self_pairs": 533896,
+  "self_pair_event_rate": 0.14952912177652578
+ },
+ "markov_gate": {
+  "n_gap1_pairs": 18648,
+  "states_seen": 8,
+  "self_auc": 0.6455761580374542,
+  "flag_rate_held": 0.9279643868878996
+ },
+ "flag_rate_held": {
+  "0.03": 0.7041683528935654,
+  "0.05": 0.6446782679077296,
+  "0.1": 0.39700526102792394
+ },
+ "flag_rate_pool": {
+  "0.03": 0.11471518987341772,
+  "0.05": 0.1050237341772152,
+  "0.1": 0.0646756329113924
+ },
+ "kb": {
+  "delivered_rows": 19064,
+  "unique_rows": 5547,
+  "share_pool_tie_at_5th": 0.17662183544303797
+ },
+ "clusters": {
+  "n_episodes_pool": 298,
+  "n_episodes_with_S": 23,
+  "n_F_blocks": 298
+ },
+ "signals": [
+  "temperature",
+  "humidity",
+  "water_level",
+  "N",
+  "P",
+  "K"
+ ],
+ "actuator_keys": [
+  "Fan",
+  "Watering",
+  "WaterPump"
+ ],
+ "slot_minutes": 5.0,
+ "prompt_cfg": {
+  "role_text": "You control the actuators of a smart greenhouse.",
+  "actuator_gloss": "Actuators: Fan (ventilation fan), Watering (watering-plant pump), WaterPump (water-pump actuator).",
+  "signal_text": [
+   [
+    "Temperature",
+    " C"
+   ],
+   [
+    "Humidity",
+    " %"
+   ],
+   [
+    "Water level",
+    " %"
+   ],
+   [
+    "N",
+    ""
+   ],
+   [
+    "P",
+    ""
+   ],
+   [
+    "K",
+    ""
+   ]
+  ],
+  "actuator_keys": [
+   "Fan",
+   "Watering",
+   "WaterPump"
+  ]
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "workorder_sha256": "3bd1b81de728e802412c13a783e8d15a676531b12b57deaa93e18912410267f2",
+ "workorder_rows": 2400,
+ "calibration_check": {
+  "before": {
+   "m_max": 3,
+   "n_pairs": 55742,
+   "mean_g": 0.08964025150814092,
+   "outcome_rate": 0.08571633597646298,
+   "difference": 0.003923915531677938,
+   "limit": 0.03,
+   "passes": true
+  },
+  "refit": null,
+  "after": {
+   "m_max": 3,
+   "n_pairs": 55742,
+   "mean_g": 0.08964025150814092,
+   "outcome_rate": 0.08571633597646298,
+   "difference": 0.003923915531677938,
+   "limit": 0.03,
+   "passes": true
+  },
+  "note": "passes: no refit"
+ },
+ "realisation": {
+  "seed": 20261128,
+  "regime": "burst",
+  "generator": "realisations.simulate_delivery",
+  "channel": {
+   "p_enter": 0.004,
+   "p_exit": 0.02,
+   "loss_low": 0.97,
+   "loss_high": 0.9999
+  },
+  "params_file": "analysis/runs_repaired/burst/network_sim_params.json",
+  "params_sha256": "17af07f3a046298e51db9dab7be4b6e8e10ab8d204a420986afc0a725adc7c5f",
+  "delivered_share": 0.8375791139240506
+ }
+}

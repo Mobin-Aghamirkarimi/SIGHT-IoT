@@ -1,0 +1,49 @@
+{
+  "description": "SHA-256 digests of the independent second-implementation reference row files (rows_burst.csv and rows_chronic.csv, 15,168 pool rows each). The CSV files themselves are not redistributed because D1 is licensed under CC BY-ND 4.0.",
+  "canonical_rows_columns": [
+    "slot",
+    "row_uid",
+    "delivered",
+    "k",
+    "episode",
+    "stratum",
+    "r",
+    "g",
+    "flag_c003",
+    "flag_c005",
+    "flag_c010",
+    "tree_Fan",
+    "tree_Watering",
+    "tree_WaterPump",
+    "true_Fan",
+    "true_Watering",
+    "true_WaterPump"
+  ],
+  "canonical_float_format": "{:.12g} (with -0.0 normalized to 0.0)",
+  "canonical_votes_nontie_columns": [
+    "slot",
+    "votes_Fan",
+    "votes_Watering",
+    "votes_WaterPump"
+  ],
+  "regimes": {
+    "burst": {
+      "filename": "rows_burst.csv",
+      "rows": 15168,
+      "raw_sha256": "fc8099c3beb6ec9c5a08370dc5a96cacf3721096c484d1547f738276ccf0aecf",
+      "raw_lf_sha256": "1ad5fc67a842a00fc909348b4931c3322b1239f6896be78dfd91506207b60011",
+      "canonical_rows_sha256": "f404d20220969f912a27a0c98c3b02a7a8f10964860db634f1c07b420a54e9ee",
+      "nontie_row_count": 13089,
+      "canonical_votes_nontie_sha256": "43aa55e2501e96cb8b429fcdef660ac2aa4196f474f0fcb4d982d9e70d149102"
+    },
+    "chronic": {
+      "filename": "rows_chronic.csv",
+      "rows": 15168,
+      "raw_sha256": "fdf90236370c51c106564701120cce5aa726e57471ffbca592db06617ec5b59c",
+      "raw_lf_sha256": "b115c254c777279593e5689ffd42e7c4647a61b37790b351fa082a98e32527fc",
+      "canonical_rows_sha256": "172c997c9332c7233aadc580cea13064d8ce0dcec77881da02d70b480dc63b34",
+      "nontie_row_count": 11820,
+      "canonical_votes_nontie_sha256": "d93b81c32dfe66bd940a02d5ca661812fae19d486d35861c0cb36c47ea429e6b"
+    }
+  }
+}

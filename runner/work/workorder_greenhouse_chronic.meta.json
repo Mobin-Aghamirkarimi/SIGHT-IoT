@@ -1,0 +1,198 @@
+{
+ "dataset": "greenhouse",
+ "regime": "chronic",
+ "seed": 20261117,
+ "n_slots": 37920,
+ "kb_n": 22752,
+ "n_pool": 15168,
+ "N_h": {
+  "F": 6422,
+  "V": 8320,
+  "S": 426
+ },
+ "shares": {
+  "F": 0.42339135021097046,
+  "V": 0.5485232067510548,
+  "S": 0.028085443037974684
+ },
+ "n_held": 8746,
+ "samples": {
+  "n2400": {
+   "n": 2400,
+   "n_h": {
+    "F": 1174,
+    "V": 800,
+    "S": 426
+   }
+  },
+  "n1500": {
+   "n": 1500,
+   "n_h": {
+    "F": 574,
+    "V": 500,
+    "S": 426
+   }
+  },
+  "rep500": {
+   "n": 500,
+   "n_h": {
+    "F": 181,
+    "V": 164,
+    "S": 155
+   }
+  },
+  "lat300": {
+   "n": 300,
+   "n_h": {
+    "F": 133,
+    "V": 89,
+    "S": 78
+   }
+  },
+  "bench40": {
+   "n": 40,
+   "n_h": {
+    "F": 23,
+    "V": 6,
+    "S": 11
+   }
+  }
+ },
+ "sample_info": {
+  "S_cap_applied": false
+ },
+ "estimator": {
+  "h": 6,
+  "f": 0.0,
+  "tree_depth": 2,
+  "depth_info": null,
+  "candidates": [
+   {
+    "h": 6,
+    "f": 0.0,
+    "self_auc": 0.7693394895962156
+   },
+   {
+    "h": 6,
+    "f": 0.01,
+    "self_auc": 0.7408958180836278
+   },
+   {
+    "h": 12,
+    "f": 0.0,
+    "self_auc": 0.754749868471393
+   },
+   {
+    "h": 12,
+    "f": 0.01,
+    "self_auc": 0.7314502150863771
+   },
+   {
+    "h": 24,
+    "f": 0.0,
+    "self_auc": 0.7397587381563981
+   },
+   {
+    "h": 24,
+    "f": 0.01,
+    "self_auc": 0.7227754738459058
+   },
+   {
+    "h": 48,
+    "f": 0.0,
+    "self_auc": 0.7250774002758154
+   },
+   {
+    "h": 48,
+    "f": 0.01,
+    "self_auc": 0.7108830864817285
+   }
+  ],
+  "n_self_pairs": 128637,
+  "self_pair_event_rate": 0.1641984809969138
+ },
+ "markov_gate": {
+  "n_gap1_pairs": 4533,
+  "states_seen": 8,
+  "self_auc": 0.6341103552632841,
+  "flag_rate_held": 0.9886805396752801
+ },
+ "flag_rate_held": {
+  "0.03": 0.32620626572147265,
+  "0.05": 0.24479762176995198,
+  "0.1": 0.1718499885662017
+ },
+ "flag_rate_pool": {
+  "0.03": 0.18809335443037975,
+  "0.05": 0.14115242616033755,
+  "0.1": 0.09909018987341772
+ },
+ "kb": {
+  "delivered_rows": 9764,
+  "unique_rows": 3974,
+  "share_pool_tie_at_5th": 0.22072784810126583
+ },
+ "clusters": {
+  "n_episodes_pool": 3456,
+  "n_episodes_with_S": 201,
+  "n_F_blocks": 304
+ },
+ "signals": [
+  "temperature",
+  "humidity",
+  "water_level",
+  "N",
+  "P",
+  "K"
+ ],
+ "actuator_keys": [
+  "Fan",
+  "Watering",
+  "WaterPump"
+ ],
+ "slot_minutes": 5.0,
+ "prompt_cfg": {
+  "role_text": "You control the actuators of a smart greenhouse.",
+  "actuator_gloss": "Actuators: Fan (ventilation fan), Watering (watering-plant pump), WaterPump (water-pump actuator).",
+  "signal_text": [
+   [
+    "Temperature",
+    " C"
+   ],
+   [
+    "Humidity",
+    " %"
+   ],
+   [
+    "Water level",
+    " %"
+   ],
+   [
+    "N",
+    ""
+   ],
+   [
+    "P",
+    ""
+   ],
+   [
+    "K",
+    ""
+   ]
+  ],
+  "actuator_keys": [
+   "Fan",
+   "Watering",
+   "WaterPump"
+  ]
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "workorder_sha256": "a7b9102df7db63a4714c237e547abef38999ee74127146a99ad940af1061c680",
+ "workorder_rows": 2400
+}

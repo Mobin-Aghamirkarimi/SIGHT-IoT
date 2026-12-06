@@ -1,0 +1,20 @@
+{
+  "p_enter_degraded": 0.1,
+  "p_exit_degraded": 0.005,
+  "loss_low": 0.35,
+  "loss_high": 0.85,
+  "achieved_live_stale_rate": 0.0572,
+  "degraded_duty_cycle": 0.9524,
+  "expected_loss_severity": 0.5721,
+  "target_range": [
+    0.05,
+    0.12
+  ],
+  "kb_cutoff_fraction": 0.6,
+  "network_regime": "chronic",
+  "regime_description": "mild but near-permanent degradation (minimise instantaneous loss severity)",
+  "selection_rule": "chronic: sort by ['loss_high', 'loss_low', 'degraded_duty_cycle'] within target range",
+  "calibrated_at_utc": "2026-09-20T10:02:26.157454+00:00",
+  "data_fingerprint": "935a4b31594ba2b4b2659b759b38270d6a0442612ad5f4467440a883a57b87a1",
+  "n_rows_calibrated_on": 37920
+}

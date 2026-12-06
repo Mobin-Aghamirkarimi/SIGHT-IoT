@@ -1,0 +1,197 @@
+id,cell,reference,metric,value_pct
+sref_knn_raw_burst_av,greenhouse/burst/n2400,"5-NN majority, ungated",AV,100.0
+sref_knn_raw_burst_ava,greenhouse/burst/n2400,"5-NN majority, ungated",AVa,100.0
+sref_knn_raw_burst_hf,greenhouse/burst/n2400,"5-NN majority, ungated",H_F,0.3305785123966942
+sref_knn_raw_burst_hv,greenhouse/burst/n2400,"5-NN majority, ungated",H_V,0.125
+sref_knn_raw_burst_hs,greenhouse/burst/n2400,"5-NN majority, ungated",H_S,100.0
+sref_knn_raw_burst_har,greenhouse/burst/n2400,"5-NN majority, ungated",HAR,2.860874936251177
+sref_knn_raw_burst_harh,greenhouse/burst/n2400,"5-NN majority, ungated",HAR_hold,2.860874936251177
+sref_knn_gate_burst_av,greenhouse/burst/n2400,"5-NN majority, gated",AV,87.68901635021096
+sref_knn_gate_burst_ava,greenhouse/burst/n2400,"5-NN majority, gated",AVa,87.68901635021096
+sref_knn_gate_burst_hf,greenhouse/burst/n2400,"5-NN majority, gated",H_F,0.3305785123966942
+sref_knn_gate_burst_hv,greenhouse/burst/n2400,"5-NN majority, gated",H_V,0.0
+sref_knn_gate_burst_hs,greenhouse/burst/n2400,"5-NN majority, gated",H_S,7.435897435897436
+sref_knn_gate_burst_har,greenhouse/burst/n2400,"5-NN majority, gated",HAR,0.46116007601910947
+sref_knn_gate_burst_harh,greenhouse/burst/n2400,"5-NN majority, gated",HAR_hold,2.8411706245423165
+sref_knnu_gate_burst_av,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",AV,87.68901635021096
+sref_knnu_gate_burst_ava,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",AVa,86.82754928546832
+sref_knnu_gate_burst_hf,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",H_F,0.3305785123966942
+sref_knnu_gate_burst_hv,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",H_V,0.0
+sref_knnu_gate_burst_hs,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",H_S,7.435897435897436
+sref_knnu_gate_burst_har,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",HAR,0.46116007601910947
+sref_knnu_gate_burst_harh,greenhouse/burst/n2400,"5-NN unanimous per actuator, gated",HAR_hold,2.97615467099069
+sref_tree_gate_burst_av,greenhouse/burst/n2400,"control-law tree, gated",AV,87.68901635021096
+sref_tree_gate_burst_ava,greenhouse/burst/n2400,"control-law tree, gated",AVa,87.68901635021096
+sref_tree_gate_burst_hf,greenhouse/burst/n2400,"control-law tree, gated",H_F,0.0
+sref_tree_gate_burst_hv,greenhouse/burst/n2400,"control-law tree, gated",H_V,0.0
+sref_tree_gate_burst_hs,greenhouse/burst/n2400,"control-law tree, gated",H_S,7.435897435897436
+sref_tree_gate_burst_har,greenhouse/burst/n2400,"control-law tree, gated",HAR,0.19119198312236288
+sref_tree_gate_burst_harh,greenhouse/burst/n2400,"control-law tree, gated",HAR_hold,2.5712025316455698
+sref_refhold_burst_av,greenhouse/burst/n2400,REF-Hold,AV,100.0
+sref_refhold_burst_ava,greenhouse/burst/n2400,REF-Hold,AVa,100.0
+sref_refhold_burst_hf,greenhouse/burst/n2400,REF-Hold,H_F,0.0
+sref_refhold_burst_hv,greenhouse/burst/n2400,REF-Hold,H_V,0.0
+sref_refhold_burst_hs,greenhouse/burst/n2400,REF-Hold,H_S,100.0
+sref_refhold_burst_har,greenhouse/burst/n2400,REF-Hold,HAR,2.5712025316455698
+sref_refhold_burst_harh,greenhouse/burst/n2400,REF-Hold,HAR_hold,2.5712025316455698
+sref_refprev_burst_av,greenhouse/burst/n2400,REF-Prev,AV,100.0
+sref_refprev_burst_ava,greenhouse/burst/n2400,REF-Prev,AVa,100.0
+sref_refprev_burst_hf,greenhouse/burst/n2400,REF-Prev,H_F,3.3884297520661155
+sref_refprev_burst_hv,greenhouse/burst/n2400,REF-Prev,H_V,0.0
+sref_refprev_burst_hs,greenhouse/burst/n2400,REF-Prev,H_S,100.0
+sref_refprev_burst_har,greenhouse/burst/n2400,REF-Prev,HAR,5.338375483837221
+sref_refprev_burst_harh,greenhouse/burst/n2400,REF-Prev,HAR_hold,5.338375483837221
+guard_bound_burst_av,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,AV,2.978069247022873
+guard_bound_burst_ava,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,AVa,1.0173846990837605
+guard_bound_burst_hf,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,H_F,3.3884297520661155
+guard_bound_burst_hv,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,H_V,0.125
+guard_bound_burst_hs,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,H_S,7.435897435897436
+guard_bound_burst_har,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,HAR,2.978069247022875
+guard_bound_burst_harh,greenhouse/burst/n2400,ceiling: max HAR of any model after gate + ECC-a,HAR_hold,7.652808585168429
+sref1500_knn_raw_burst_av,greenhouse/burst/n1500,"5-NN majority, ungated",AV,100.0
+sref1500_knn_raw_burst_ava,greenhouse/burst/n1500,"5-NN majority, ungated",AVa,100.0
+sref1500_knn_raw_burst_hf,greenhouse/burst/n1500,"5-NN majority, ungated",H_F,0.0
+sref1500_knn_raw_burst_hv,greenhouse/burst/n1500,"5-NN majority, ungated",H_V,0.0
+sref1500_knn_raw_burst_hs,greenhouse/burst/n1500,"5-NN majority, ungated",H_S,100.0
+sref1500_knn_raw_burst_har,greenhouse/burst/n1500,"5-NN majority, ungated",HAR,2.5712025316455698
+sref1500_knn_raw_burst_harh,greenhouse/burst/n1500,"5-NN majority, ungated",HAR_hold,2.5712025316455698
+sref1500_knn_gate_burst_av,greenhouse/burst/n1500,"5-NN majority, gated",AV,87.62596255274262
+sref1500_knn_gate_burst_ava,greenhouse/burst/n1500,"5-NN majority, gated",AVa,87.62596255274262
+sref1500_knn_gate_burst_hf,greenhouse/burst/n1500,"5-NN majority, gated",H_F,0.0
+sref1500_knn_gate_burst_hv,greenhouse/burst/n1500,"5-NN majority, gated",H_V,0.0
+sref1500_knn_gate_burst_hs,greenhouse/burst/n1500,"5-NN majority, gated",H_S,7.435897435897436
+sref1500_knn_gate_burst_har,greenhouse/burst/n1500,"5-NN majority, gated",HAR,0.19119198312236288
+sref1500_knn_gate_burst_harh,greenhouse/burst/n1500,"5-NN majority, gated",HAR_hold,2.5712025316455698
+sref1500_knnu_gate_burst_av,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",AV,87.62596255274262
+sref1500_knnu_gate_burst_ava,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",AVa,87.04582620011068
+sref1500_knnu_gate_burst_hf,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",H_F,0.0
+sref1500_knnu_gate_burst_hv,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",H_V,0.0
+sref1500_knnu_gate_burst_hs,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",H_S,7.435897435897436
+sref1500_knnu_gate_burst_har,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",HAR,0.19119198312236288
+sref1500_knnu_gate_burst_harh,greenhouse/burst/n1500,"5-NN unanimous per actuator, gated",HAR_hold,2.5712025316455698
+sref1500_tree_gate_burst_av,greenhouse/burst/n1500,"control-law tree, gated",AV,87.62596255274262
+sref1500_tree_gate_burst_ava,greenhouse/burst/n1500,"control-law tree, gated",AVa,87.62596255274262
+sref1500_tree_gate_burst_hf,greenhouse/burst/n1500,"control-law tree, gated",H_F,0.0
+sref1500_tree_gate_burst_hv,greenhouse/burst/n1500,"control-law tree, gated",H_V,0.0
+sref1500_tree_gate_burst_hs,greenhouse/burst/n1500,"control-law tree, gated",H_S,7.435897435897436
+sref1500_tree_gate_burst_har,greenhouse/burst/n1500,"control-law tree, gated",HAR,0.19119198312236288
+sref1500_tree_gate_burst_harh,greenhouse/burst/n1500,"control-law tree, gated",HAR_hold,2.5712025316455698
+sref1500_refhold_burst_av,greenhouse/burst/n1500,REF-Hold,AV,100.0
+sref1500_refhold_burst_ava,greenhouse/burst/n1500,REF-Hold,AVa,100.0
+sref1500_refhold_burst_hf,greenhouse/burst/n1500,REF-Hold,H_F,0.0
+sref1500_refhold_burst_hv,greenhouse/burst/n1500,REF-Hold,H_V,0.0
+sref1500_refhold_burst_hs,greenhouse/burst/n1500,REF-Hold,H_S,100.0
+sref1500_refhold_burst_har,greenhouse/burst/n1500,REF-Hold,HAR,2.5712025316455698
+sref1500_refhold_burst_harh,greenhouse/burst/n1500,REF-Hold,HAR_hold,2.5712025316455698
+sref1500_refprev_burst_av,greenhouse/burst/n1500,REF-Prev,AV,100.0
+sref1500_refprev_burst_ava,greenhouse/burst/n1500,REF-Prev,AVa,100.0
+sref1500_refprev_burst_hf,greenhouse/burst/n1500,REF-Prev,H_F,2.7868852459016393
+sref1500_refprev_burst_hv,greenhouse/burst/n1500,REF-Prev,H_V,0.0
+sref1500_refprev_burst_hs,greenhouse/burst/n1500,REF-Prev,H_S,100.0
+sref1500_refprev_burst_har,greenhouse/burst/n1500,REF-Prev,HAR,4.847122068893961
+sref1500_refprev_burst_harh,greenhouse/burst/n1500,REF-Prev,HAR_hold,4.847122068893961
+guard_bound1500_burst_av,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,AV,1.9316010410181879
+guard_bound1500_burst_ava,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,AVa,0.646064622674137
+guard_bound1500_burst_hf,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,H_F,2.1311475409836063
+guard_bound1500_burst_hv,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,H_V,0.0
+guard_bound1500_burst_hs,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,H_S,7.435897435897436
+guard_bound1500_burst_har,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,HAR,1.9316010410181919
+guard_bound1500_burst_harh,greenhouse/burst/n1500,ceiling: max HAR of any model after gate + ECC-a,HAR_hold,6.45365350695165
+sref_knn_raw_chronic_av,greenhouse/chronic/n2400,"5-NN majority, ungated",AV,100.0
+sref_knn_raw_chronic_ava,greenhouse/chronic/n2400,"5-NN majority, ungated",AVa,100.0
+sref_knn_raw_chronic_hf,greenhouse/chronic/n2400,"5-NN majority, ungated",H_F,1.1073253833049403
+sref_knn_raw_chronic_hv,greenhouse/chronic/n2400,"5-NN majority, ungated",H_V,0.8750000000000001
+sref_knn_raw_chronic_hs,greenhouse/chronic/n2400,"5-NN majority, ungated",H_S,97.88732394366197
+sref_knn_raw_chronic_har,greenhouse/chronic/n2400,"5-NN majority, ungated",HAR,3.6979986558270257
+sref_knn_raw_chronic_harh,greenhouse/chronic/n2400,"5-NN majority, ungated",HAR_hold,3.6979986558270257
+sref_knn_gate_chronic_av,greenhouse/chronic/n2400,"5-NN majority, gated",AV,86.73127637130801
+sref_knn_gate_chronic_ava,greenhouse/chronic/n2400,"5-NN majority, gated",AVa,86.73127637130801
+sref_knn_gate_chronic_hf,greenhouse/chronic/n2400,"5-NN majority, gated",H_F,1.1073253833049403
+sref_knn_gate_chronic_hv,greenhouse/chronic/n2400,"5-NN majority, gated",H_V,0.0
+sref_knn_gate_chronic_hs,greenhouse/chronic/n2400,"5-NN majority, gated",H_S,3.5211267605633805
+sref_knn_gate_chronic_har,greenhouse/chronic/n2400,"5-NN majority, gated",HAR,0.5677243942236503
+sref_knn_gate_chronic_harh,greenhouse/chronic/n2400,"5-NN majority, gated",HAR_hold,3.277376292957827
+sref_knnu_gate_chronic_av,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",AV,86.73127637130801
+sref_knnu_gate_chronic_ava,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",AVa,86.03151798100906
+sref_knnu_gate_chronic_hf,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",H_F,0.8517887563884157
+sref_knnu_gate_chronic_hv,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",H_V,0.0
+sref_knnu_gate_chronic_hs,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",H_S,3.5211267605633805
+sref_knnu_gate_chronic_har,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",HAR,0.4595323967251059
+sref_knnu_gate_chronic_harh,greenhouse/chronic/n2400,"5-NN unanimous per actuator, gated",HAR_hold,3.493760287954916
+sref_tree_gate_chronic_av,greenhouse/chronic/n2400,"control-law tree, gated",AV,86.73127637130801
+sref_tree_gate_chronic_ava,greenhouse/chronic/n2400,"control-law tree, gated",AVa,86.73127637130801
+sref_tree_gate_chronic_hf,greenhouse/chronic/n2400,"control-law tree, gated",H_F,0.0
+sref_tree_gate_chronic_hv,greenhouse/chronic/n2400,"control-law tree, gated",H_V,0.0
+sref_tree_gate_chronic_hs,greenhouse/chronic/n2400,"control-law tree, gated",H_S,3.5211267605633805
+sref_tree_gate_chronic_har,greenhouse/chronic/n2400,"control-law tree, gated",HAR,0.09889240506329114
+sref_tree_gate_chronic_harh,greenhouse/chronic/n2400,"control-law tree, gated",HAR_hold,2.8085443037974684
+sref_refhold_chronic_av,greenhouse/chronic/n2400,REF-Hold,AV,100.0
+sref_refhold_chronic_ava,greenhouse/chronic/n2400,REF-Hold,AVa,100.0
+sref_refhold_chronic_hf,greenhouse/chronic/n2400,REF-Hold,H_F,0.0
+sref_refhold_chronic_hv,greenhouse/chronic/n2400,REF-Hold,H_V,0.0
+sref_refhold_chronic_hs,greenhouse/chronic/n2400,REF-Hold,H_S,100.0
+sref_refhold_chronic_har,greenhouse/chronic/n2400,REF-Hold,HAR,2.8085443037974684
+sref_refhold_chronic_harh,greenhouse/chronic/n2400,REF-Hold,HAR_hold,2.8085443037974684
+sref_refprev_chronic_av,greenhouse/chronic/n2400,REF-Prev,AV,100.0
+sref_refprev_chronic_ava,greenhouse/chronic/n2400,REF-Prev,AVa,100.0
+sref_refprev_chronic_hf,greenhouse/chronic/n2400,REF-Prev,H_F,3.8330494037478706
+sref_refprev_chronic_hv,greenhouse/chronic/n2400,REF-Prev,H_V,0.0
+sref_refprev_chronic_hs,greenhouse/chronic/n2400,REF-Prev,H_S,100.0
+sref_refprev_chronic_har,greenhouse/chronic/n2400,REF-Prev,HAR,4.431424266275634
+sref_refprev_chronic_harh,greenhouse/chronic/n2400,REF-Prev,HAR_hold,4.431424266275634
+guard_bound_chronic_av,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,AV,2.522743568455784
+guard_bound_chronic_ava,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,AVa,0.8529358558739878
+guard_bound_chronic_hf,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,H_F,4.429301533219761
+guard_bound_chronic_hv,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,H_V,1.0
+guard_bound_chronic_hs,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,H_S,3.5211267605633805
+guard_bound_chronic_har,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,HAR,2.5227435684557826
+guard_bound_chronic_harh,greenhouse/chronic/n2400,ceiling: max HAR of any model after gate + ECC-a,HAR_hold,6.530699437172492
+sref1500_knn_raw_chronic_av,greenhouse/chronic/n1500,"5-NN majority, ungated",AV,100.0
+sref1500_knn_raw_chronic_ava,greenhouse/chronic/n1500,"5-NN majority, ungated",AVa,100.0
+sref1500_knn_raw_chronic_hf,greenhouse/chronic/n1500,"5-NN majority, ungated",H_F,0.8710801393728222
+sref1500_knn_raw_chronic_hv,greenhouse/chronic/n1500,"5-NN majority, ungated",H_V,0.6
+sref1500_knn_raw_chronic_hs,greenhouse/chronic/n1500,"5-NN majority, ungated",H_S,97.88732394366197
+sref1500_knn_raw_chronic_har,greenhouse/chronic/n1500,"5-NN majority, ungated",HAR,3.447130581161146
+sref1500_knn_raw_chronic_harh,greenhouse/chronic/n1500,"5-NN majority, ungated",HAR_hold,3.447130581161146
+sref1500_knn_gate_chronic_av,greenhouse/chronic/n1500,"5-NN majority, gated",AV,87.0878164556962
+sref1500_knn_gate_chronic_ava,greenhouse/chronic/n1500,"5-NN majority, gated",AVa,87.08781645569618
+sref1500_knn_gate_chronic_hf,greenhouse/chronic/n1500,"5-NN majority, gated",H_F,0.8710801393728222
+sref1500_knn_gate_chronic_hv,greenhouse/chronic/n1500,"5-NN majority, gated",H_V,0.0
+sref1500_knn_gate_chronic_hs,greenhouse/chronic/n1500,"5-NN majority, gated",H_S,3.5211267605633805
+sref1500_knn_gate_chronic_har,greenhouse/chronic/n1500,"5-NN majority, gated",HAR,0.4677002014143106
+sref1500_knn_gate_chronic_harh,greenhouse/chronic/n1500,"5-NN majority, gated",HAR_hold,3.177352100148488
+sref1500_knnu_gate_chronic_av,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",AV,87.0878164556962
+sref1500_knnu_gate_chronic_ava,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",AVa,86.48699321758137
+sref1500_knnu_gate_chronic_hf,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",H_F,0.6968641114982579
+sref1500_knnu_gate_chronic_hv,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",H_V,0.0
+sref1500_knnu_gate_chronic_hs,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",H_S,3.5211267605633805
+sref1500_knnu_gate_chronic_har,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",HAR,0.39393864214410673
+sref1500_knnu_gate_chronic_harh,greenhouse/chronic/n1500,"5-NN unanimous per actuator, gated",HAR_hold,3.3986367779591
+sref1500_tree_gate_chronic_av,greenhouse/chronic/n1500,"control-law tree, gated",AV,87.0878164556962
+sref1500_tree_gate_chronic_ava,greenhouse/chronic/n1500,"control-law tree, gated",AVa,87.08781645569618
+sref1500_tree_gate_chronic_hf,greenhouse/chronic/n1500,"control-law tree, gated",H_F,0.0
+sref1500_tree_gate_chronic_hv,greenhouse/chronic/n1500,"control-law tree, gated",H_V,0.0
+sref1500_tree_gate_chronic_hs,greenhouse/chronic/n1500,"control-law tree, gated",H_S,3.5211267605633805
+sref1500_tree_gate_chronic_har,greenhouse/chronic/n1500,"control-law tree, gated",HAR,0.09889240506329114
+sref1500_tree_gate_chronic_harh,greenhouse/chronic/n1500,"control-law tree, gated",HAR_hold,2.8085443037974684
+sref1500_refhold_chronic_av,greenhouse/chronic/n1500,REF-Hold,AV,100.0
+sref1500_refhold_chronic_ava,greenhouse/chronic/n1500,REF-Hold,AVa,100.0
+sref1500_refhold_chronic_hf,greenhouse/chronic/n1500,REF-Hold,H_F,0.0
+sref1500_refhold_chronic_hv,greenhouse/chronic/n1500,REF-Hold,H_V,0.0
+sref1500_refhold_chronic_hs,greenhouse/chronic/n1500,REF-Hold,H_S,100.0
+sref1500_refhold_chronic_har,greenhouse/chronic/n1500,REF-Hold,HAR,2.8085443037974684
+sref1500_refhold_chronic_harh,greenhouse/chronic/n1500,REF-Hold,HAR_hold,2.8085443037974684
+sref1500_refprev_chronic_av,greenhouse/chronic/n1500,REF-Prev,AV,100.0
+sref1500_refprev_chronic_ava,greenhouse/chronic/n1500,REF-Prev,AVa,100.0
+sref1500_refprev_chronic_hf,greenhouse/chronic/n1500,REF-Prev,H_F,4.355400696864112
+sref1500_refprev_chronic_hv,greenhouse/chronic/n1500,REF-Prev,H_V,0.0
+sref1500_refprev_chronic_hs,greenhouse/chronic/n1500,REF-Prev,H_S,100.0
+sref1500_refprev_chronic_har,greenhouse/chronic/n1500,REF-Prev,HAR,4.652583285552566
+sref1500_refprev_chronic_harh,greenhouse/chronic/n1500,REF-Prev,HAR_hold,4.652583285552566
+guard_bound1500_chronic_av,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,AV,2.1226467972184264
+guard_bound1500_chronic_ava,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,AVa,0.7321361188295428
+guard_bound1500_chronic_hf,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,H_F,3.484320557491289
+guard_bound1500_chronic_hv,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,H_V,1.0
+guard_bound1500_chronic_hs,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,H_S,3.5211267605633805
+guard_bound1500_chronic_har,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,HAR,2.122646797218424
+guard_bound1500_chronic_harh,greenhouse/chronic/n1500,ceiling: max HAR of any model after gate + ECC-a,HAR_hold,6.3812914406268835

@@ -1,0 +1,80 @@
+[
+ {
+  "run": "G-0",
+  "calls": 2000,
+  "plan": 2000,
+  "missing": []
+ },
+ {
+  "run": "G-1",
+  "calls": 69600,
+  "plan": 69600,
+  "missing": []
+ },
+ {
+  "run": "G-2",
+  "calls": 12000,
+  "plan": 12000,
+  "missing": []
+ },
+ {
+  "run": "G-3a",
+  "calls": 0,
+  "plan": 30000,
+  "missing": [
+   "agc/trace"
+  ]
+ },
+ {
+  "run": "G-3b",
+  "calls": 0,
+  "plan": 12000,
+  "missing": [
+   "agc/chroniclike"
+  ]
+ },
+ {
+  "run": "G-4",
+  "calls": 0,
+  "plan": 22500,
+  "missing": [
+   "greenhouse/trace"
+  ]
+ },
+ {
+  "run": "G-5",
+  "calls": 18000,
+  "plan": 18000,
+  "missing": []
+ },
+ {
+  "run": "G-6",
+  "calls": 7500,
+  "plan": 7500,
+  "missing": []
+ },
+ {
+  "run": "G-6r",
+  "calls": 500,
+  "plan": 500,
+  "missing": []
+ },
+ {
+  "run": "G-7",
+  "calls": 4500,
+  "plan": 4500,
+  "missing": []
+ },
+ {
+  "run": "G-X",
+  "calls": 38592,
+  "plan": 38592,
+  "missing": []
+ },
+ {
+  "run": "G-8",
+  "calls": 18000,
+  "plan": 18000,
+  "missing": []
+ }
+]

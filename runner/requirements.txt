@@ -1,0 +1,8 @@
+# Versions used when the work orders were built and the tests were run (17 Nov 2026).
+# The GPU step (bench.py, run_llm.py, energy.py, score.py) needs only numpy and pandas.
+# prepare.py and the tests also need scipy, scikit-learn and pytest.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pytest==9.1.1

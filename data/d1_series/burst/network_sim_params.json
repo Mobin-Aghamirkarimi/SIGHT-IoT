@@ -1,0 +1,20 @@
+{
+  "p_enter_degraded": 0.004,
+  "p_exit_degraded": 0.02,
+  "loss_low": 0.97,
+  "loss_high": 0.9999,
+  "achieved_live_stale_rate": 0.0644,
+  "degraded_duty_cycle": 0.1667,
+  "expected_loss_severity": 0.1767,
+  "target_range": [
+    0.05,
+    0.12
+  ],
+  "kb_cutoff_fraction": 0.6,
+  "network_regime": "burst",
+  "regime_description": "rare but severe outages (minimise expected loss over the horizon)",
+  "selection_rule": "burst: sort by ['expected_loss_severity', 'loss_high'] within target range",
+  "calibrated_at_utc": "2026-09-20T03:27:40.172468+00:00",
+  "data_fingerprint": "ffd6f1cf33bd3d3afbb749b401e410a618f2e7aae87e28a1c8b7c6588cdda088",
+  "n_rows_calibrated_on": 37920
+}

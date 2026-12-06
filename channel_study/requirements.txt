@@ -1,0 +1,7 @@
+# Versions of the study package (../runner/requirements.txt) and matplotlib for the figures.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pytest==9.1.1
+matplotlib==3.11.2

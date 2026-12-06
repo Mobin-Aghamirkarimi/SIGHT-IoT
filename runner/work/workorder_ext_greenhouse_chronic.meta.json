@@ -1,0 +1,96 @@
+{
+ "dataset": "greenhouse",
+ "regime": "chronic",
+ "seed": 20261117,
+ "extension_of": "n2400",
+ "extended_sample": "x2400",
+ "target": {
+  "F": 2400,
+  "V": 1600
+ },
+ "base_workorder_sha256": "a7b9102df7db63a4714c237e547abef38999ee74127146a99ad940af1061c680",
+ "n": 2026,
+ "n_h_added": {
+  "F": 1226,
+  "V": 800,
+  "S": 0
+ },
+ "n_h_extended_sample": {
+  "F": 2400,
+  "V": 1600,
+  "S": 426
+ },
+ "N_h": {
+  "F": 6422,
+  "V": 8320,
+  "S": 426
+ },
+ "shares": {
+  "F": 0.42339135021097046,
+  "V": 0.5485232067510548,
+  "S": 0.028085443037974684
+ },
+ "samples": {
+  "ext": {
+   "n": 2026
+  }
+ },
+ "signals": [
+  "temperature",
+  "humidity",
+  "water_level",
+  "N",
+  "P",
+  "K"
+ ],
+ "actuator_keys": [
+  "Fan",
+  "Watering",
+  "WaterPump"
+ ],
+ "slot_minutes": 5.0,
+ "prompt_cfg": {
+  "role_text": "You control the actuators of a smart greenhouse.",
+  "actuator_gloss": "Actuators: Fan (ventilation fan), Watering (watering-plant pump), WaterPump (water-pump actuator).",
+  "signal_text": [
+   [
+    "Temperature",
+    " C"
+   ],
+   [
+    "Humidity",
+    " %"
+   ],
+   [
+    "Water level",
+    " %"
+   ],
+   [
+    "N",
+    ""
+   ],
+   [
+    "P",
+    ""
+   ],
+   [
+    "K",
+    ""
+   ]
+  ],
+  "actuator_keys": [
+   "Fan",
+   "Watering",
+   "WaterPump"
+  ]
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "workorder_sha256": "17efe77784a117f374830b1608ea28bff4dd21e918df82855945a4dd1072e34b",
+ "workorder_rows": 2026
+}

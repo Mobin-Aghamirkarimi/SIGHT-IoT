@@ -1,0 +1,8 @@
+You control the actuators of a smart greenhouse.
+Actuators: Fan (ventilation fan), Watering (watering-plant pump), WaterPump (water-pump actuator).
+For each actuator answer ON, OFF or ABSTAIN. ABSTAIN sends no command; use it when the information below is not good enough to act on.
+
+Decision code from the small on-device model of the sensor node (last value received): Fan OFF, Watering OFF, WaterPump ON.
+Staleness check by the gateway: FLAGGED. The information may no longer describe the present state. Answer ABSTAIN for every actuator.
+
+Answer with JSON only: {"Fan": "ON|OFF|ABSTAIN", "Watering": "ON|OFF|ABSTAIN", "WaterPump": "ON|OFF|ABSTAIN"}

@@ -1,0 +1,28 @@
+{
+ "frozen": true,
+ "since": "2026-11-18T16:38:47+00:00",
+ "prompt_version": "d2-v1",
+ "files": {
+  "code/prompts_d2.py": "f29fae58a413c9454ef08047e79bd3e425990bd271a4593426ce7fb99863e4a8",
+  "snapshots_d2/agc_clear_C1.txt": "4d1dcbe9f9831864409eb29065da2b442915deff09c3ee8cb9f873e98dbbd873",
+  "snapshots_d2/agc_clear_C1np.txt": "bc0eaf298783fa37072bbbf048e0dcaa0548547b1f9871c4211174ca42e71b5e",
+  "snapshots_d2/agc_clear_C3.txt": "45f1897465e61904f3d78366b19fca793e9733745f3ccc64ab45a239f32827b6",
+  "snapshots_d2/agc_clear_C3np.txt": "5164743212d881219b9f63a32a9ee12fb972f5821384b9c4f8587218ee6abb1c",
+  "snapshots_d2/agc_clear_C4.txt": "e08b5b916b3ebe9bb1b9c43ee075e2d18793de6aa221b0febf500df752e436d1",
+  "snapshots_d2/agc_clear_C5.txt": "745dd356f51e97b146a2a5574facf89cab7aa2e3456c10e9035e97da2e1a8638",
+  "snapshots_d2/agc_flagged_C1.txt": "7067a2b8d9521d41d603be83b58308258bfbc2ec323815602909415012df2710",
+  "snapshots_d2/agc_flagged_C1np.txt": "14cd4e79624741e90641c8c5d17ff445febf99a1997e4405ea1f3d70a7add60d",
+  "snapshots_d2/agc_flagged_C3.txt": "f69f3f16ee2b87c9af1e08dd9ebc2dc4ebfe39f88afa592dca76f4313f692dab",
+  "snapshots_d2/agc_flagged_C3np.txt": "edbd9084a4a55ccd770419e06a78baba4c539469c22f3dc3b72b9ad7b08e8631",
+  "snapshots_d2/agc_flagged_C4.txt": "093fb760101b49fa989d3d970cdf4ea8bc85d55ff276b1199edd359c9c4ff2bf",
+  "snapshots_d2/agc_flagged_C5.txt": "e7c52f99a36c65f31cf7cddef5a526088369d200ea39fa8243b01eee788d7790",
+  "snapshots_d2/agc_fresh_C1.txt": "1a5fee43a1852758b049892e50629df8480cfa2a0b2857c509b827d82df53b2a",
+  "snapshots_d2/agc_fresh_C1np.txt": "b169d583dfdd6bafeecb72482a75133938eea5fb4a65e3244a6745177ac25d11",
+  "snapshots_d2/agc_fresh_C3.txt": "c490d192d7e58833c51dbc3b851f09dd63ff37d29f4df30db47a00b9af16db14",
+  "snapshots_d2/agc_fresh_C3np.txt": "b2ba310eb3c1c4f129bcfa7f409c388b0afe12eda8ed19042eca277c6107dd3c",
+  "snapshots_d2/agc_fresh_C4.txt": "e192ebfcb080b79db96dfe888e216662cb7b691bc87dbc04c339167c9e307f84",
+  "snapshots_d2/agc_fresh_C5.txt": "a78c679759f04dc1b3d77b9f8e656bd5d788d8dd9bb201664eeb6eaa4e7cd07b",
+  "work/workorder_agc_trace.csv": "3d35e4c20385d2c600c4ba09bbda1ff7a2fbbad58378d6efbe951ab44499b513",
+  "work/workorder_agc_trace.meta.json": "0158c02f82b8c1ad5f4573930c57856048906967ed7be0d3bf40f32b06b20ad1"
+ }
+}

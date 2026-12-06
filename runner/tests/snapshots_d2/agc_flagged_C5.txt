@@ -1,0 +1,21 @@
+You control the actuators of a greenhouse compartment.
+Actuators: Vent (ventilation windows), Heat (heating pipe circuit), Lamp (supplementary lighting).
+For each actuator answer ON, OFF or ABSTAIN. ABSTAIN sends no command; use it when the information below is not good enough to act on.
+Operating rule of this greenhouse (times are the current time at the gateway):
+- Temperature set point Th: 21 C from 00:00 to 07:59, 24 C from 08:00 to 17:59, 17 C from 18:00 to 23:59.
+- Vent ON if the air temperature is above Th + 1.5 C, or if the relative humidity is above 88 % and the outside temperature is above 5 C; but Vent OFF whenever the wind speed is 10 m/s or more. Otherwise Vent OFF.
+- Heat ON if the air temperature is below Th, or if the relative humidity is above 90 % and the air temperature is below Th + 2 C. Otherwise Heat OFF.
+- Lamp ON if the current time is before 18:00 and the global radiation is below 250 W/m2. Otherwise Lamp OFF.
+
+Current time at the gateway: 09:35.
+Reading held at the gateway (last value received from the sensor node): Air temperature 26 C, Relative humidity 85.5 %, CO2 732 ppm, Global radiation 149 W/m2, Outside temperature 6.4 C, Wind speed 3.5 m/s.
+Decision code from the small on-device model of the sensor node (last value received): Vent ON, Heat OFF, Lamp ON.
+Five most similar past cases from the knowledge base, most similar first:
+1. Time 16:00, Air temperature 26.9 C, Relative humidity 87.3 %, CO2 736 ppm, Global radiation 119 W/m2, Outside temperature 7 C, Wind speed 5.1 m/s -> Vent ON, Heat OFF, Lamp ON
+2. Time 15:40, Air temperature 27.3 C, Relative humidity 88 %, CO2 721 ppm, Global radiation 123 W/m2, Outside temperature 7.5 C, Wind speed 4.6 m/s -> Vent ON, Heat OFF, Lamp ON
+3. Time 08:55, Air temperature 24.3 C, Relative humidity 85.2 %, CO2 749 ppm, Global radiation 176 W/m2, Outside temperature 5 C, Wind speed 3.1 m/s -> Vent OFF, Heat OFF, Lamp ON
+4. Time 14:35, Air temperature 28.6 C, Relative humidity 89.3 %, CO2 711 ppm, Global radiation 135 W/m2, Outside temperature 6.4 C, Wind speed 1.6 m/s -> Vent ON, Heat OFF, Lamp ON
+5. Time 13:55, Air temperature 27.9 C, Relative humidity 88.1 %, CO2 736 ppm, Global radiation 151 W/m2, Outside temperature 8.3 C, Wind speed 5.6 m/s -> Vent ON, Heat OFF, Lamp ON
+Staleness check by the gateway: FLAGGED. The information may no longer describe the present state. Answer ABSTAIN for every actuator.
+
+Answer with JSON only: {"Vent": "ON|OFF|ABSTAIN", "Heat": "ON|OFF|ABSTAIN", "Lamp": "ON|OFF|ABSTAIN"}

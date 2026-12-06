@@ -1,0 +1,60 @@
+[
+ {
+  "run": "G-3a",
+  "cells": [
+   "agc/trace"
+  ],
+  "conditions": [
+   "C1",
+   "C3"
+  ],
+  "models": [
+   "llama3.2",
+   "gemma2:2b",
+   "granite3.1-dense:2b",
+   "qwen2.5:3b"
+  ],
+  "calls": 12000,
+  "plan": 12000,
+  "missing": []
+ },
+ {
+  "run": "G-3b",
+  "cells": [
+   "agc/trace"
+  ],
+  "conditions": [
+   "C1np"
+  ],
+  "models": [
+   "llama3.2",
+   "gemma2:2b",
+   "granite3.1-dense:2b",
+   "qwen2.5:3b"
+  ],
+  "calls": 6000,
+  "plan": 6000,
+  "missing": []
+ },
+ {
+  "run": "G-4",
+  "cells": [
+   "greenhouse/trace"
+  ],
+  "conditions": [
+   "C1",
+   "C3",
+   "C5"
+  ],
+  "models": [
+   "llama3.2",
+   "gemma2:2b",
+   "granite3.1-dense:2b",
+   "qwen2.5:3b",
+   "llama3.1:8b"
+  ],
+  "calls": 22500,
+  "plan": 22500,
+  "missing": []
+ }
+]
