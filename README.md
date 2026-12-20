@@ -1,21 +1,5 @@
 # SIGHT: A Staleness-Aware Guard Against Wrong Commands From Small LLM Controllers Under Lossy IoT Telemetry
 
-Code, frozen inputs and CPU results for the paper *SIGHT: A Staleness-Aware Guard Against Wrong Commands From Small
-LLM Controllers Under Lossy IoT Telemetry* (submitted to the IEEE Internet of Things Journal).
-Repository: `https://github.com/Mobin-Aghamirkarimi/SIGHT-IoT`.
-
-SIGHT is a deterministic guard on the site controller of an IoT deployment, placed between a small language-model
-(LLM) controller and the actuators, for sites whose sensor nodes report over a lossy low-power link. It needs no access
-to the model weights, no extra model call and no radio traffic, and it only withholds commands, so it never raises the
-wrong-command rate (WCR). Its staleness gate withholds every command when a closed-form staleness belief, built from
-decision margins, signal drift and age and calibrated on self-labeled pairs of delivered readings, marks the held
-reading as probably decision-stale; its evidence check withholds a command that contradicts five unanimous retrieved
-cases. The evaluation uses greenhouse data: the logged readings and actuator states of a smart greenhouse (D1) are
-replayed under simulated burst and chronic loss and a recorded LoRaWAN trace for five open-weight models of 2 to 8
-billion parameters served by Ollama and nine further checkpoints, complemented by a second greenhouse dataset with a
-prompt-stated policy (D2-P), a sweep of 72 channels with transmitter-side remedies and 21 further recorded links. The
-detectors, the channel study and the figures run on the CPU; the LLM runs need one GPU.
-
 ## Requirements
 
 - Linux or macOS with bash; Python 3.12 or 3.13. Packages are pinned in `requirements.txt` (numpy, pandas, scipy,
