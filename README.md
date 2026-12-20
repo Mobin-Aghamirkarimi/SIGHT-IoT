@@ -110,6 +110,4 @@ Each package checks its own files and the files it imports against recorded SHA-
 | LoED: The LoRaWAN at the Edge Dataset | L. Bhatia, M. Breza, R. Marfievici, J. A. McCann, Proc. DATA '20, 2020, doi:10.1145/3419016.3431491; Zenodo, doi:10.5281/zenodo.4121430 | CC BY 4.0 | delivery sequence of the recorded-trace link in `runner/plugins_data/loed_link_T3_delivery.csv`; the archive (398 MB) is downloaded by `real_links/run.sh` and `channel_study/run.sh` and SHA-256 checked |
 | Language models | Ollama library: `llama3.2`, `gemma2:2b`, `granite3.1-dense:2b`, `qwen2.5:3b`, `llama3.1:8b`; further checkpoints in `followup/cells_followup.py` | licences of the model publishers | not included; pulled by the setup scripts and pinned by digest |
 
-## Citation
 
-To be added with the paper.
